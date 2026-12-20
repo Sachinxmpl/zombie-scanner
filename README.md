@@ -312,7 +312,7 @@ allow, and the rest still run. Add `--strict` to fail instead.
 ### GitHub Action
 
 ```yaml
-- uses: Sachinxmpl/zombie-scanner@v0.4.0
+- uses: Sachinxmpl/zombie-scanner@v0.4.1
   with:
     args: --all-regions --min-cost 1
     fail-if-above: "50"   # optional
@@ -405,7 +405,7 @@ zombie-scanner --json | jq -r '.findings[] | select(.confidence == "HIGH") | .re
 ```json
 {
   "schema_version": "1",
-  "tool": { "name": "zombie-scanner", "version": "0.4.0", "commit": "b1b2aa5" },
+  "tool": { "name": "zombie-scanner", "version": "0.4.1", "commit": "b1b2aa5" },
   "account_id": "123456789012",
   "accounts": ["123456789012"],
   "regions": ["us-east-1"],
