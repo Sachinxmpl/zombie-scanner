@@ -6,7 +6,25 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Before 1.0, the JSON
 output's `schema_version` is what tells you whether scripts will keep working.
 
-## ## [0.4.0] - 2026-11-13
+## [0.4.1] - 2026-12-20
+
+A security rebuild. Nothing about scanning, output or permissions changed.
+
+### Security
+
+- Built with Go 1.27.5. The v0.4.0 binaries were built with Go 1.27.4, which
+  has six known standard-library vulnerabilities (GO-2026-7037, GO-2026-7038,
+  GO-2026-7039, GO-2026-7049, GO-2026-7051, GO-2026-7052) in `net/http`,
+  `mime/multipart` and `encoding/json`. If you installed with `go install`,
+  you built it with your own Go toolchain and are unaffected if that is 1.27.5
+  or later.
+
+### Changed
+
+- Updated dependencies: AWS SDK for Go v2, `charmbracelet/lipgloss` 1.1.1,
+  `golang.org/x/term` 0.49.0.
+
+## [0.4.0] - 2026-11-13
 
 ### Added
 
@@ -193,7 +211,8 @@ First release. Six checks (`ebs-unattached`, `eip-unassociated`,
 output, several regions at once, confidence levels, a generated IAM policy, and
 signed releases. Read-only, and checked in CI.
 
-[Unreleased]: https://github.com/Sachinxmpl/zombie-scanner/compare/v0.4.0...HEAD
+[Unreleased]: https://github.com/Sachinxmpl/zombie-scanner/compare/v0.4.1...HEAD
+[0.4.1]: https://github.com/Sachinxmpl/zombie-scanner/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/Sachinxmpl/zombie-scanner/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/Sachinxmpl/zombie-scanner/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/Sachinxmpl/zombie-scanner/compare/v0.1.1...v0.2.0
